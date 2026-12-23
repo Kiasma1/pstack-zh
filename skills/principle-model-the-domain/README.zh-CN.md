@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-model-the-domain`。安装本仓库的技能后，Codex 输入 `$principle-model-the-domain`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-model-the-domain`，Cursor 输入 `/principle-model-the-domain`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-model-the-domain 钱谱导入页偶尔同时显示完成和失败。请梳理可能状态、允许的转换和应排除的组合。

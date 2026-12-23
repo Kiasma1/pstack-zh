@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-attack-the-premise`。安装本仓库的技能后，Codex 输入 `$principle-attack-the-premise`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-attack-the-premise`，Cursor 输入 `/principle-attack-the-premise`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-attack-the-premise 钱谱切币反应慢，加缓存和预加载都没解决。请找出两次改动的共同假设，设计一项能推翻它的检查。

@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/maintain-formal-verification-skill`。安装本仓库的技能后，Codex 输入 `$maintain-formal-verification-skill`。
+**手动调用**　Codex 输入 `$maintain-formal-verification-skill`，Cursor 输入 `/maintain-formal-verification-skill`，再写你的需求。
 
 ```text
 $maintain-formal-verification-skill 图片加载拆成预览图和高清图两步后，请复核原防串图模型。只更新验证材料，区分真实缺陷和模型过时。

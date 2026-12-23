@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-separate-before-serializing-shared-state`。安装本仓库的技能后，Codex 输入 `$principle-separate-before-serializing-shared-state`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-separate-before-serializing-shared-state`，Cursor 输入 `/principle-separate-before-serializing-shared-state`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-separate-before-serializing-shared-state 两本钱谱同时导入时进度偶尔倒退。请检查它们是否在覆盖同一文件，并设计并行写入验证。

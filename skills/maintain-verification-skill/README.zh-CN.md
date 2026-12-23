@@ -4,12 +4,10 @@
 
 ## 怎样调用
 
-此流程以 Cursor 为主，可能依赖特定工具、助手或工作区路径。Codex 可以读取技能，执行前请核对当前工具是否支持所需步骤。
-
-**手动调用**　Cursor 输入 `/maintain-verification-skill`。安装本仓库的技能后，Codex 输入 `$maintain-verification-skill`。
+**手动调用**　Codex 输入 `$maintain-verification-skill`，Cursor 输入 `/maintain-verification-skill`，再写你的需求。
 
 ```text
-/maintain-verification-skill 复查钱谱现有验收技能，在隔离测试库里逐项实测。只修说明和脚本，产品缺陷单列，先不要推送。
+$maintain-verification-skill 复查钱谱现有验收技能，在隔离测试库里逐项实测。只修说明和脚本，产品缺陷单列，先不要推送。
 ```
 
 **你可以期待什么**　得到功能覆盖情况、无法到达的入口及原因、修正过的脚本和复测证据。

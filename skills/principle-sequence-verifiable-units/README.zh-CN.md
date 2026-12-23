@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-sequence-verifiable-units`。安装本仓库的技能后，Codex 输入 `$principle-sequence-verifiable-units`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-sequence-verifiable-units`，Cursor 输入 `/principle-sequence-verifiable-units`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-sequence-verifiable-units 请为分批转换扫描页命名设计实施计划，每批列出原始清单、唯一改动、检查和停止条件。

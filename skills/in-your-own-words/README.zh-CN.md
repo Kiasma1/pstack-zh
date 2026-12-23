@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/in-your-own-words`。安装本仓库的技能后，Codex 输入 `$in-your-own-words`。
+**手动调用**　Codex 输入 `$in-your-own-words`，Cursor 输入 `/in-your-own-words`，再写你的需求。
 
 ```text
 $in-your-own-words 我说想更快比较两枚钱币，主要是反复缩放和找同一个字太麻烦。先复述你理解的目标和困难，暂时别设计方案。

@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/create-formal-verification-skill`。安装本仓库的技能后，Codex 输入 `$create-formal-verification-skill`。
+**手动调用**　Codex 输入 `$create-formal-verification-skill`，Cursor 输入 `/create-formal-verification-skill`，再写你的需求。
 
 ```text
 $create-formal-verification-skill 请为钱谱的快速换图创建项目验证技能，检查两次请求无论谁先完成，都只显示当前选中的钱币。只在临时副本做故障演示。

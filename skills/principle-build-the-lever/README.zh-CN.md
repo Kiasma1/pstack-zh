@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-build-the-lever`。安装本仓库的技能后，Codex 输入 `$principle-build-the-lever`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-build-the-lever`，Cursor 输入 `/principle-build-the-lever`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-build-the-lever 请用手工核对过的清单作样例，写个只读小工具，检查扫描页是否缺号或重号，再重复运行验证。

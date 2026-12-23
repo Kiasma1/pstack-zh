@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/ketchup-video`。安装本仓库的技能后，Codex 输入 `$ketchup-video`。
+**手动调用**　Codex 输入 `$ketchup-video`，Cursor 输入 `/ketchup-video`，再写你的需求。
 
 ```text
 $ketchup-video 请用这段对话已有的改版前后截图做一段中文字幕短片，讲清钱谱精读卡发生了什么变化，把需要我确认的事项列在视频下面。

@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-test-behavior-not-implementation`。安装本仓库的技能后，Codex 输入 `$principle-test-behavior-not-implementation`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-test-behavior-not-implementation`，Cursor 输入 `/principle-test-behavior-not-implementation`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-test-behavior-not-implementation 请检查钱谱横滑测试，确保短拖不换币、有效横滑换一枚，内部手势函数改名也不影响判断。

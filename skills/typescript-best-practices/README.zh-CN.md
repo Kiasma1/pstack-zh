@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/typescript-best-practices`。安装本仓库的技能后，Codex 输入 `$typescript-best-practices`。
+**手动调用**　Codex 输入 `$typescript-best-practices`，Cursor 输入 `/typescript-best-practices`，再写你的需求。
 
 ```text
 $typescript-best-practices 只读检查这个 TypeScript 项目里的图片加载状态和外部数据解析。指出哪里可能同时显示错误和成功，给一个最小改法及验证样例。

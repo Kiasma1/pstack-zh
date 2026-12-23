@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/architect`。安装本仓库的技能后，Codex 输入 `$architect`。
+**手动调用**　Codex 输入 `$architect`，Cursor 输入 `/architect`，再写你的需求。
 
 ```text
 $architect 钱谱的列表、详情和大图都能收藏。请先查清现有收藏记录由谁管理，给我两种保持三处一致的设计和你的推荐，只讨论方案。

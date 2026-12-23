@@ -4,12 +4,10 @@
 
 ## 怎样调用
 
-此流程以 Cursor 为主，可能依赖特定工具、助手或工作区路径。Codex 可以读取技能，执行前请核对当前工具是否支持所需步骤。
-
-**手动调用**　Cursor 输入 `/recall`。安装本仓库的技能后，Codex 输入 `$recall`。
+**手动调用**　Codex 输入 `$recall`，Cursor 输入 `/recall`，再写你的需求。
 
 ```text
-/recall 请只回顾当前项目最近七天有关图片预加载的工作。列出做完的部分、还没验证的假设和最值得先做的一步，不读其他项目的会话。
+$recall 请只回顾当前项目最近七天有关图片预加载的工作。列出做完的部分、还没验证的假设和最值得先做的一步，不读其他项目的会话。
 ```
 
 **你可以期待什么**　会给出简短概况、每条工作的状态、反复出现的问题和一个下一步。有记录的结论能追到来源，查不到的部分会注明。
@@ -24,9 +22,9 @@
 
 **这样写的用意**　如果你已经提供足够完整的交接内容，可以直接据此继续。
 
-### 2. 从 Cursor 为当前项目保存的对话中寻找记录，按范围筛选。
+### 2. 在 Codex 里按会话起始时的工作目录筛选。
 
-> Transcripts live at `~/.cursor/projects/<slug>/agent-transcripts/<uuid>/<uuid>.jsonl`
+> Keep only files whose first line has `payload.cwd` equal to the workspace path.
 
 **这样写的用意**　同名文件可能分属不同项目。换过目录时也可能漏掉旧记录。
 

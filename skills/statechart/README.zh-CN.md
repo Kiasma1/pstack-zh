@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/statechart`。安装本仓库的技能后，Codex 输入 `$statechart`。
+**手动调用**　Codex 输入 `$statechart`，Cursor 输入 `/statechart`，再写你的需求。
 
 ```text
 $statechart 用 TLA+ 模拟钱谱连续点开甲、乙两枚钱币的过程。检查甲图晚到会不会覆盖乙图，用中文画最短出错路径。需要联网安装工具时先说明。

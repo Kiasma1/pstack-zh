@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-prove-it-works`。安装本仓库的技能后，Codex 输入 `$principle-prove-it-works`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-prove-it-works`，Cursor 输入 `/principle-prove-it-works`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-prove-it-works 请验证钱谱导出的收藏清单，直接打开成品，核对总数、前三条和末条记录，再说明未验证项。

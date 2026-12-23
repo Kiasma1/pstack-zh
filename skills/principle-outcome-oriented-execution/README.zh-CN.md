@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-outcome-oriented-execution`。安装本仓库的技能后，Codex 输入 `$principle-outcome-oriented-execution`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-outcome-oriented-execution`，Cursor 输入 `/principle-outcome-oriented-execution`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-outcome-oriented-execution 计划用测试副本更换钱谱索引格式。请划定可短时中断的功能、阶段检查、回退办法和最终验收。

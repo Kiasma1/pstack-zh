@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-minimize-reader-load`。安装本仓库的技能后，Codex 输入 `$principle-minimize-reader-load`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-minimize-reader-load`，Cursor 输入 `/principle-minimize-reader-load`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-minimize-reader-load 请梳理钱谱收藏总数从哪里来、哪些操作会改变它，找出可以省去的传递层。

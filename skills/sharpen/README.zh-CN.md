@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/sharpen`。安装本仓库的技能后，Codex 输入 `$sharpen`。
+**手动调用**　Codex 输入 `$sharpen`，Cursor 输入 `/sharpen`，再写你的需求。
 
 ```text
 $sharpen 请把“让钱谱打开大图更快”改写成一段有原始数据、对照方法和验收依据的提示词。只改写需求，范围限定在打开大图。

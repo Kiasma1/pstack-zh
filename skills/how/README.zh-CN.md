@@ -4,12 +4,10 @@
 
 ## 怎样调用
 
-此流程以 Cursor 为主，可能依赖特定工具、助手或工作区路径。Codex 可以读取技能，执行前请核对当前工具是否支持所需步骤。
-
-**手动调用**　Cursor 输入 `/how`。安装本仓库的技能后，Codex 输入 `$how`。
+**手动调用**　Codex 输入 `$how`，Cursor 输入 `/how`，再写你的需求。
 
 ```text
-/how 请只读钱谱手机端的代码，用我能看懂的中文讲讲从点缩略图到看见高清图，依次发生了什么。请标出负责读图和显示的文件。
+$how 请只读钱谱手机端的代码，用我能看懂的中文讲讲从点缩略图到看见高清图，依次发生了什么。请标出负责读图和显示的文件。
 ```
 
 **你可以期待什么**　能沿着一次点击看清数据经过哪些地方、分别由谁处理，以及下一步应去哪里看代码。
@@ -32,7 +30,7 @@
 
 ### 3. 交给一个只读助手完成调查和讲解。环境不支持分派时，由当前助手直接完成。
 
-> Spawn one Task subagent with `subagent_type: generalPurpose` and `readonly: true` that explores and explains in one pass.
+> Spawn one read-only general-purpose subagent that explores and explains in one pass
 
 **这样写的用意**　原文默认读者有开发经验。刚入门时，可以要求结合屏幕上看得到的操作，用中文解释。
 

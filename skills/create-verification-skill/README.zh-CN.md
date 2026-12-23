@@ -4,12 +4,10 @@
 
 ## 怎样调用
 
-此流程以 Cursor 为主，可能依赖特定工具、助手或工作区路径。Codex 可以读取技能，执行前请核对当前工具是否支持所需步骤。
-
-**手动调用**　Cursor 输入 `/create-verification-skill`。安装本仓库的技能后，Codex 输入 `$create-verification-skill`。
+**手动调用**　Codex 输入 `$create-verification-skill`，Cursor 输入 `/create-verification-skill`，再写你的需求。
 
 ```text
-/create-verification-skill 给钱谱创建项目验收技能，列出搜索、打开大图和收藏的验收方法，在隔离测试库里跑通收藏并留证。保护正式数据。
+$create-verification-skill 给钱谱创建项目验收技能，列出搜索、打开大图和收藏的验收方法，在隔离测试库里跑通收藏并留证。保护正式数据。
 ```
 
 **你可以期待什么**　项目里应有 `verify-…` 技能、功能索引和三项操作说明。收藏要有实测证据，其余两项标明是否已跑。

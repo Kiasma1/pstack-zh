@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-exhaust-the-design-space`。安装本仓库的技能后，Codex 输入 `$principle-exhaust-the-design-space`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-exhaust-the-design-space`，Cursor 输入 `/principle-exhaust-the-design-space`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-exhaust-the-design-space 请给钱谱做两个切币原型，一个侧重快速轻扫，一个侧重慢拖对比。用同一组图试滑，暂不改正式版。

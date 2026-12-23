@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-boundary-discipline`。安装本仓库的技能后，Codex 输入 `$principle-boundary-discipline`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-boundary-discipline`，Cursor 输入 `/principle-boundary-discipline`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-boundary-discipline 钱谱从表格导入购藏记录。请划分日期校验、错误提示和按月统计各自的位置，举一条无效日期的例子。

@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-laziness-protocol`。安装本仓库的技能后，Codex 输入 `$principle-laziness-protocol`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-laziness-protocol`，Cursor 输入 `/principle-laziness-protocol`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-laziness-protocol 钱谱导出按钮和快捷键的可用条件不同。请找出重复判断，给出覆盖两个入口的最小修复。

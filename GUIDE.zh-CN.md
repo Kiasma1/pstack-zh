@@ -1,12 +1,10 @@
 # pstack 中文使用指南
 
-不知道选哪个时，先在 Cursor 里输入 `/poteto-help`，说出你想做的事。下面每个技能名都能点开，里面有中文示例、预期结果和英文原句解读。
+不知道选哪个时，先在 Codex 里输入 `$poteto-help`，说出你想做的事。Cursor 用户把命令开头的 `$` 换成 `/`。下面每个技能名都能点开，里面有中文示例、预期结果和英文原句解读。
 
-[首页与安装方法](README.md) · [实战教程 · 怎样组合使用 reframe 和 sharpen](REFRAME-SHARPEN.zh-CN.md) · [pstack 来源仓库](https://github.com/cursor/plugins/tree/main/pstack)
+[安装方法](README.md) · [实战教程 · 怎样组合使用 reframe 和 sharpen](REFRAME-SHARPEN.zh-CN.md) · [Cursor 官方原作](https://github.com/cursor/plugins/tree/main/pstack) · [多工具适配版](https://github.com/backnotprop/pstack)
 
 ## 第一次用，从这几句开始
-
-下面是 Codex 写法。使用 Cursor 时，把开头的 `$` 换成 `/`。原版的一些工作流程依赖 Cursor 的子助手、会话路径或工具。
 
 | 你遇到的情况 | 可以直接发给 Codex |
 | --- | --- |
@@ -136,4 +134,4 @@
 | 让代码更容易追踪 | [`$principle-minimize-reader-load`](skills/principle-minimize-reader-load/README.zh-CN.md) |
 | 可逆的常规工作先推进 | [`$principle-never-block-on-the-human`](skills/principle-never-block-on-the-human/README.zh-CN.md) |
 
-[上游英文指南](docs/guide/README.md) · [返回首页](README.md)
+[英文指南](docs/guide/README.md) · [返回首页](README.md)

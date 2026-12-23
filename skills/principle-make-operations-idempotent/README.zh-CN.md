@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-make-operations-idempotent`。安装本仓库的技能后，Codex 输入 `$principle-make-operations-idempotent`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-make-operations-idempotent`，Cursor 输入 `/principle-make-operations-idempotent`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-make-operations-idempotent 请用样例图片验证批量导入，连续运行两次，再在写索引前中断并重试。

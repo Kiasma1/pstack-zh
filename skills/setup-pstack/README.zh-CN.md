@@ -4,13 +4,13 @@
 
 ## 怎样调用
 
-**适用于 Cursor**　输入 `/setup-pstack`，也可以直接描述配置 pstack 模型或推理预算的需求。这里写入的是 Cursor 规则，Codex 用户可以跳过这一步。
+**可以手动点名，也可以自动匹配。** 例如询问怎样设置 pstack 的模型和推理预算。在 Codex 输入 `$setup-pstack`，在 Cursor 输入 `/setup-pstack`。
 
 ```text
-/setup-pstack 请用中文列出当前 Cursor 支持的模型和推理档位，解释 medium 和 small 有什么区别。先预览各角色怎么分配，等我确认再写入。
+$setup-pstack 请用中文列出当前 Codex 支持的模型和推理档位，解释 medium 和 small 有什么区别。先预览各角色怎么分配，等我确认再写入。
 ```
 
-**你可以期待什么**　应先看到角色、可用模型、推理强度和待确认处。确认后，设置写到 `~/.cursor/rules/pstack-models.mdc`，新会话可以使用。
+**你可以期待什么**　应先看到角色、可用模型、推理强度和待确认处。确认保存后，Codex 中的 pstack 技能可以在选模型时读取 `~/.agents/pstack-models.md`。
 
 **使用提醒**　只想用 `$reframe` 或 `$bro` 时可以跳过设置。预算是推理强度的相对档位，不保证具体花费。重复配置会重写设置文件，确认前先看差异。
 
@@ -24,7 +24,7 @@
 
 ### 2. 读取现有选择，找出需迁移的旧设置。
 
-> If `~/.cursor/rules/pstack-models.mdc` already exists, read it and treat its `# budget` line and its role values as the current choices.
+> If the settings file already exists, read it and treat its `# budget` line and its role values as the current choices.
 
 **这样写的用意**　用户自选的角色要保留，确实淘汰的角色或名称变化要说清。
 
@@ -46,9 +46,9 @@
 
 **这样写的用意**　模型出现在英文示例里，不能证明你当前可以调用它。
 
-### 6. 设置保存后，在新的 Cursor 会话里生效。
+### 6. 在 Codex 里，pstack 按需读取这份设置。
 
-> Tell the user the rule was written and that it applies to new sessions.
+> In other harnesses, pstack skills read `~/.agents/pstack-models.md` when they pick a model.
 
 **这样写的用意**　这只影响相应技能选择模型的过程。随后可能询问要不要给项目另建验证技能，可以跳过。
 

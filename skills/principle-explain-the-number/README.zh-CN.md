@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-explain-the-number`。安装本仓库的技能后，Codex 输入 `$principle-explain-the-number`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-explain-the-number`，Cursor 输入 `/principle-explain-the-number`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-explain-the-number 新版钱谱打开图片好像快了三成。请设计对照测试，区分首次与再次打开，说明什么证据能支持这个说法。

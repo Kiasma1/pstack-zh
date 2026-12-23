@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-migrate-callers-then-delete-legacy-apis`。安装本仓库的技能后，Codex 输入 `$principle-migrate-callers-then-delete-legacy-apis`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-migrate-callers-then-delete-legacy-apis`，Cursor 输入 `/principle-migrate-callers-then-delete-legacy-apis`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-migrate-callers-then-delete-legacy-apis 请检查钱谱内部旧查图函数有哪些使用者，拟定迁移顺序和验收办法，先不删除。

@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-guard-the-context-window`。安装本仓库的技能后，Codex 输入 `$principle-guard-the-context-window`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-guard-the-context-window`，Cursor 输入 `/principle-guard-the-context-window`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-guard-the-context-window 请分批检查钱谱导入日志，主对话保留错误类型、次数和定位线索，不贴整份日志。

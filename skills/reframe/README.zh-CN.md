@@ -4,7 +4,7 @@
 
 ## 1. 怎么用
 
-**手动调用**　Cursor 输入 `/reframe`。安装本仓库的技能后，Codex 输入 `$reframe`。示例使用 Codex 写法。
+**手动调用**　Codex 输入 `$reframe`，Cursor 输入 `/reframe`，再写你的需求。可以直接试这句。
 
 ```text
 $reframe 我想让钱谱的图片浏览体验更好，左右滑动更舒服，图片打开更快。请用中文解释，保留英文术语，先不要改代码。
@@ -108,4 +108,4 @@ $reframe 我想把两枚钱币放在一起比较同一个字的笔画。请参�
 
 ---
 
-本说明书供人阅读。英文执行规则保存在 [SKILL.md](SKILL.md)，本仓库附加的 Codex 手动触发设置见 [agents/openai.yaml](agents/openai.yaml) 中的 `allow_implicit_invocation: false`。更新英文版后，可按第 3 节的引文逐段核对中文说明。
+本说明书供人阅读。英文执行规则保存在 [SKILL.md](SKILL.md)，适配版的 Codex 手动触发设置见 [agents/openai.yaml](agents/openai.yaml) 中的 `allow_implicit_invocation: false`。更新英文版后，可按第 3 节的引文逐段核对中文说明。

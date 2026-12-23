@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/benchmark-checklist`。安装本仓库的技能后，Codex 输入 `$benchmark-checklist`。
+**手动调用**　Codex 输入 `$benchmark-checklist`，Cursor 输入 `/benchmark-checklist`，再写你的需求。
 
 ```text
 $benchmark-checklist 请用同一台设备和同一批钱币图片，对照新旧两版从点击到高清图显示的耗时。首次和重复打开分开统计，报告失败次数和波动。缺少设备或版本就写明限制。

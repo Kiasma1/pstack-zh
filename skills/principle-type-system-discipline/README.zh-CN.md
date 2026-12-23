@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-type-system-discipline`。安装本仓库的技能后，Codex 输入 `$principle-type-system-discipline`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-type-system-discipline`，Cursor 输入 `/principle-type-system-discipline`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-type-system-discipline 钱谱里页码和钱币编号都是整数，偶尔会传反。请给出能提前发现这种错误的最小类型设计和正反样例。

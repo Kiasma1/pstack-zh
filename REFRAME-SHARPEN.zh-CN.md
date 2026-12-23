@@ -118,4 +118,4 @@ flowchart TD
 
 能通过实验判断的选择，让执行助手先做小样再推荐。涉及审美、产品方向和个人偏好的取舍，由你来定。
 
-[查看 reframe 英文原文](skills/reframe/SKILL.md) · [查看 sharpen 英文原文](skills/sharpen/SKILL.md) · [pstack 来源仓库](https://github.com/cursor/plugins/tree/main/pstack)
+[查看 reframe 英文原文](skills/reframe/SKILL.md) · [查看 sharpen 英文原文](skills/sharpen/SKILL.md) · [Cursor 官方原作](https://github.com/cursor/plugins/tree/main/pstack) · [多工具适配版](https://github.com/backnotprop/pstack)

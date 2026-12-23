@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-redesign-from-first-principles`。安装本仓库的技能后，Codex 输入 `$principle-redesign-from-first-principles`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-redesign-from-first-principles`，Cursor 输入 `/principle-redesign-from-first-principles`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-redesign-from-first-principles 钱谱要支持一枚钱币多张细节图。请从头考虑理想设计，再列出从当前版本逐步过渡的方案。

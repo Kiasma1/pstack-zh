@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-experience-first`。安装本仓库的技能后，Codex 输入 `$principle-experience-first`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-experience-first`，Cursor 输入 `/principle-experience-first`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-experience-first 我想给钱谱精读页加六个按钮。请按连续看图和快速收藏这两个动作，给出保留、收起或暂缓的理由。

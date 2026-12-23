@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/technical-writing`。安装本仓库的技能后，Codex 输入 `$technical-writing`。
+**手动调用**　Codex 输入 `$technical-writing`，Cursor 输入 `/technical-writing`，再写你的需求。
 
 ```text
 $technical-writing 请对照当前应用和已有说明，写一份给第一次使用钱谱的人看的导入教程。每步告诉我点哪里、应该看到什么，数据风险要提前写。

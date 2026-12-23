@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-foundational-thinking`。安装本仓库的技能后，Codex 输入 `$principle-foundational-thinking`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-foundational-thinking`，Cursor 输入 `/principle-foundational-thinking`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-foundational-thinking 请规划钱谱多书检索的数据组织和实施顺序，考虑按编号找图、按朝代筛选和同时导入。

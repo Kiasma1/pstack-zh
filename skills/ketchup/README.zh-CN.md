@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/ketchup`。安装本仓库的技能后，Codex 输入 `$ketchup`。
+**手动调用**　Codex 输入 `$ketchup`，Cursor 输入 `/ketchup`，再写你的需求。
 
 ```text
 $ketchup 我刚回来。请用中文告诉我，自从我说要修复翻图卡顿之后，有哪些结果，还有什么需要我拍板？

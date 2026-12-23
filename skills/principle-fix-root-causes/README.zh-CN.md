@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-fix-root-causes`。安装本仓库的技能后，Codex 输入 `$principle-fix-root-causes`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-fix-root-causes`，Cursor 输入 `/principle-fix-root-causes`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-fix-root-causes 请排查钱谱快速切换后收藏到上一枚的原因，用测试数据重现并追踪编号首次不一致的环节。

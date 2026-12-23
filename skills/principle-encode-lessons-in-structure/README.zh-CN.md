@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-encode-lessons-in-structure`。安装本仓库的技能后，Codex 输入 `$principle-encode-lessons-in-structure`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-encode-lessons-in-structure`，Cursor 输入 `/principle-encode-lessons-in-structure`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-encode-lessons-in-structure 钱谱导出时已两次漏掉原书页码。请找出能自动拦住遗漏的地方，用有页码和缺页码的样例验证。

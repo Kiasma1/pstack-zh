@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-never-block-on-the-human`。安装本仓库的技能后，Codex 输入 `$principle-never-block-on-the-human`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-never-block-on-the-human`，Cursor 输入 `/principle-never-block-on-the-human`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-never-block-on-the-human 请先盘点重复扫描页，生成可复核的候选清单。保留全部原件，需要我决定的情况集中列出。

@@ -4,7 +4,7 @@
 
 ## 怎样调用
 
-**手动调用**　Cursor 输入 `/principle-subtract-before-you-add`。安装本仓库的技能后，Codex 输入 `$principle-subtract-before-you-add`。其他技能也可能根据任务引用这条原则。
+**手动调用**　Codex 输入 `$principle-subtract-before-you-add`，Cursor 输入 `/principle-subtract-before-you-add`，再写你的需求。其他技能也可能根据任务引用这条原则。
 
 ```text
 $principle-subtract-before-you-add 请先只读检查钱谱筛选功能，列出重复规则、可能失效的入口和证据，再说明新增朝代筛选最少要改哪里。
